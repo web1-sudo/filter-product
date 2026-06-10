@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Filter</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="text-center">
+
+            <button class="btn btn-outline-primary filter-btn active" data-filter="all">
+
+                All
+
+            </button>
+
+            <button class="btn btn-outline-primary filter-btn" data-filter="MCB">
+
+                MCB
+
+            </button>
+
+            <button class="btn btn-outline-primary filter-btn" data-filter="Isolator">
+
+                Isolator
+
+            </button>
+        </div>
+
+
+        <!-- Sidebar Filters -->
+        <aside class="filters">
+
+            <h2>Filters</h2>
+
+            <!-- Current Rating -->
+
+            <div class="filter-group">
+
+                <h4>Current Rating</h4>
+
+                <label>
+                    <input type="checkbox" class="rating" value="02A">
+                    02A
+                </label>
+
+                <label>
+                    <input type="checkbox" class="rating" value="03A">
+                    03A
+                </label>
+
+                <label>
+                    <input type="checkbox" class="rating" value="04A">
+                    04A
+                </label>
+
+                <label>
+                    <input type="checkbox" class="rating" value="05A">
+                    05A
+                </label>
+
+                <label>
+                    <input type="checkbox" class="rating" value="06A">
+                    06A
+                </label>
+
+                <label>
+                    <input type="checkbox" class="rating" value="07A">
+                    07A
+                </label>
+
+                <label>
+                    <input type="checkbox" class="rating" value="10A">
+                    10A
+                </label>
+
+                <label>
+                    <input type="checkbox" class="rating" value="32A">
+                    32A
+                </label>
+
+            </div>
+
+            <!-- Curve Type -->
+
+            <div class="filter-group">
+
+                <h4>Curve Type</h4>
+
+                <label>
+                    <input type="checkbox" class="curve" value="B">
+                    B
+                </label>
+
+                <label>
+                    <input type="checkbox" class="curve" value="C">
+                    C
+                </label>
+
+            </div>
+
+            <!-- Pole Type -->
+
+            <div class="filter-group">
+
+                <h4>No of Poles</h4>
+
+                <label>
+                    <input type="checkbox" class="pole" value="Single Pole">
+
+                    Single Pole
+                </label>
+
+                <label>
+                    <input type="checkbox" class="pole" value="Double Pole">
+
+                    Double Pole
+                </label>
+
+                <label>
+                    <input type="checkbox" class="pole" value="Three Pole">
+
+                    Three Pole
+                </label>
+
+                <label>
+                    <input type="checkbox" class="pole" value="Four Pole">
+
+                    Four Pole
+                </label>
+
+            </div>
+
+        </aside>
+
+        <!-- Product Section -->
+        <div id="productContainer" class="products"></div>
+
+        <!-- Pagination -->
+
+        <div id="pagination" class="pagination-box mt-5"></div>
+
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/filter.js"></script>
+
+</body>
+
+</html>
